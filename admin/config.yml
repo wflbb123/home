@@ -1,0 +1,52 @@
+backend:
+  name: github
+  repo: wflbb123/home
+  branch: dev
+  base_url: https://decap-proxy.15725306022.workers.dev
+  auth_endpoint: /auth
+
+site_url: https://home.linchuanbuild.cv
+display_url: https://home.linchuanbuild.cv
+locale: zh_Hans
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "links"
+    label: "主页链接"
+    files:
+      - name: "site_links"
+        label: "站点链接"
+        file: "src/assets/siteLinks.json"
+        fields:
+          - label: "链接列表"
+            name: "items"
+            widget: "list"
+            root: true
+            fields:
+              - { label: "图标", name: "icon", widget: "string" }
+              - { label: "名称", name: "name", widget: "string" }
+              - { label: "地址", name: "link", widget: "string" }
+      - name: "social_links"
+        label: "社交链接"
+        file: "src/assets/socialLinks.json"
+        fields:
+          - label: "链接列表"
+            name: "items"
+            widget: "list"
+            root: true
+            fields:
+              - { label: "名称", name: "name", widget: "string" }
+              - { label: "图标路径", name: "icon", widget: "string" }
+              - { label: "提示", name: "tip", widget: "string" }
+              - { label: "地址", name: "url", widget: "string" }
+  - name: "posts"
+    label: "文章"
+    folder: "content/posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "标题", name: "title", widget: "string" }
+      - { label: "日期", name: "date", widget: "datetime" }
+      - { label: "正文", name: "body", widget: "markdown" }
