@@ -1,20 +1,22 @@
-[
-  {
-    "name": "Github",
-    "icon": "/images/icon/github.png",
-    "tip": "去 Github 看看",
-    "url": "https://github.com/wflbb123"
-  },
-  {
-    "name": "Twitter",
-    "icon": "/images/icon/twitter.png",
-    "tip": "X 上找我",
-    "url": "https://x.com/wflbb9myy"
-  },
-  {
-    "name": "Email",
-    "icon": "/images/icon/email.png",
-    "tip": "来封 Email ~",
-    "url": "mailto:hello@linchuanbuild.cv"
-  }
-]
+{
+  "items": [
+    {
+      "name": "Github",
+      "icon": "/images/icon/github.png",
+      "tip": "去 Github 看看",
+      "url": "https://github.com/wflbb123"
+    },
+    {
+      "name": "Twitter",
+      "icon": "/images/icon/twitter.png",
+      "tip": "X 上找我",
+      "url": "https://x.com/wflbb9myy"
+    },
+    {
+      "name": "Email",
+      "icon": "/images/icon/email.png",
+      "tip": "来封 Email ~",
+      "url": "mailto:hello@linchuanbuild.cv"
+    }
+  ]
+}
