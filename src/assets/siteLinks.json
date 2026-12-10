@@ -1,37 +1,39 @@
-[
-  {
-    "icon": "LaptopCode",
-    "name": "工具箱",
-    "link": "https://tools.linchuanbuild.cv"
-  },
-  {
-    "icon": "Compass",
-    "name": "短链接",
-    "link": "https://link.linchuanbuild.cv"
-  },
-  {
-    "icon": "Cloud",
-    "name": "图床",
-    "link": "https://img.linchuanbuild.cv"
-  },
-  {
-    "icon": "Fire",
-    "name": "图片压缩",
-    "link": "https://compress.linchuanbuild.cv"
-  },
-  {
-    "icon": "Book",
-    "name": "邮箱",
-    "link": "https://mail.linchuanbuild.cv"
-  },
-  {
-    "icon": "Blog",
-    "name": "状态监测",
-    "link": "https://status.linchuanbuild.cv"
-  },
-  {
-    "icon": "CompactDisc",
-    "name": "网站统计",
-    "link": "https://monitor.linchuanbuild.cv"
-  }
-]
+{
+  "items": [
+    {
+      "icon": "LaptopCode",
+      "name": "工具箱",
+      "link": "https://tools.linchuanbuild.cv"
+    },
+    {
+      "icon": "Compass",
+      "name": "短链接",
+      "link": "https://link.linchuanbuild.cv"
+    },
+    {
+      "icon": "Cloud",
+      "name": "图床",
+      "link": "https://img.linchuanbuild.cv"
+    },
+    {
+      "icon": "Fire",
+      "name": "图片压缩",
+      "link": "https://compress.linchuanbuild.cv"
+    },
+    {
+      "icon": "Book",
+      "name": "邮箱",
+      "link": "https://mail.linchuanbuild.cv"
+    },
+    {
+      "icon": "Blog",
+      "name": "状态监测",
+      "link": "https://status.linchuanbuild.cv"
+    },
+    {
+      "icon": "CompactDisc",
+      "name": "网站统计",
+      "link": "https://monitor.linchuanbuild.cv"
+    }
+  ]
+}
