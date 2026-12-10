@@ -23,7 +23,6 @@ collections:
           - label: "链接列表"
             name: "items"
             widget: "list"
-            root: true
             fields:
               - { label: "图标", name: "icon", widget: "string" }
               - { label: "名称", name: "name", widget: "string" }
@@ -35,7 +34,6 @@ collections:
           - label: "链接列表"
             name: "items"
             widget: "list"
-            root: true
             fields:
               - { label: "名称", name: "name", widget: "string" }
               - { label: "图标路径", name: "icon", widget: "string" }
