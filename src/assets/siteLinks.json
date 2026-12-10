@@ -6,7 +6,17 @@
       "link": "https://tools.linchuanbuild.cv"
     },
     {
-      "icon": "Compass",
+      "icon": "Image",
+      "name": "Squoosh 压图",
+      "link": "https://squoosh.linchuanbuild.cv"
+    },
+    {
+      "icon": "Compress",
+      "name": "批量压图",
+      "link": "https://compress.linchuanbuild.cv"
+    },
+    {
+      "icon": "Link",
       "name": "短链接",
       "link": "https://link.linchuanbuild.cv"
     },
@@ -16,24 +26,29 @@
       "link": "https://img.linchuanbuild.cv"
     },
     {
-      "icon": "Fire",
-      "name": "图片压缩",
-      "link": "https://compress.linchuanbuild.cv"
-    },
-    {
-      "icon": "Book",
+      "icon": "Envelope",
       "name": "邮箱",
       "link": "https://mail.linchuanbuild.cv"
     },
     {
-      "icon": "Blog",
+      "icon": "ChartBar",
+      "name": "网站统计",
+      "link": "https://monitor.linchuanbuild.cv"
+    },
+    {
+      "icon": "Heartbeat",
       "name": "状态监测",
       "link": "https://status.linchuanbuild.cv"
     },
     {
-      "icon": "CompactDisc",
-      "name": "网站统计",
-      "link": "https://monitor.linchuanbuild.cv"
+      "icon": "Edit",
+      "name": "内容管理",
+      "link": "https://cms.linchuanbuild.cv"
+    },
+    {
+      "icon": "Github",
+      "name": "GitHub 主页",
+      "link": "https://wflbb123.github.io"
     }
   ]
 }
