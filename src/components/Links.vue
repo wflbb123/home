@@ -47,7 +47,9 @@ import { Link, Blog, CompactDisc, Cloud, Compass, Book, Fire, LaptopCode } from 
 import { mainStore } from "@/store";
 import { Swiper, SwiperSlide } from "swiper/vue";
 import { Pagination, Mousewheel } from "swiper/modules";
-import siteLinks from "@/assets/siteLinks.json";
+import siteLinksData from "@/assets/siteLinks.json";
+
+const siteLinks = siteLinksData.items;
 
 const store = mainStore();
 
