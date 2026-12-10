@@ -18,7 +18,9 @@
 </template>
 
 <script setup>
-import socialLinks from "@/assets/socialLinks.json";
+import socialLinksData from "@/assets/socialLinks.json";
+
+const socialLinks = socialLinksData.items;
 
 // 社交链接提示
 const socialTip = ref("通过这里联系我吧");
