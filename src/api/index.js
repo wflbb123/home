@@ -70,10 +70,24 @@ export const getWeather = async (key, city) => {
 // 备用天气 API：Open-Meteo（免费免 Key）+ IP 定位
 // 返回结构与原教书先生 API 保持一致，供 Weather.vue 直接使用
 export const getOtherWeather = async () => {
-  const loc = await (await fetch("https://ipapi.co/json/")).json();
-  const lat = loc.latitude;
-  const lon = loc.longitude;
-  const city = loc.city || "未知地区";
+  // IP 定位：两个免费源互为备份，避免单源限流导致失败
+  let lat = null;
+  let lon = null;
+  let city = "未知地区";
+  try {
+    const loc = await (await fetch("https://ipapi.co/json/")).json();
+    if (loc && loc.latitude) {
+      lat = loc.latitude;
+      lon = loc.longitude;
+      city = loc.city || city;
+    }
+  } catch (e) {}
+  if (lat === null) {
+    const loc2 = await (await fetch("https://ipwho.is/")).json();
+    lat = loc2.latitude;
+    lon = loc2.longitude;
+    city = loc2.city || city;
+  }
   const url =
     `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}` +
     `&current=temperature_2m,weather_code,wind_speed_10m,wind_direction_10m` +
